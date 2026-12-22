@@ -1,1 +1,0 @@
-# daira2525.github.io
