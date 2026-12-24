@@ -3,6 +3,10 @@ body {
   color: #ffffff;            /* 文字色（白） */
 }
 
+ol {
+  list-style: none;
+}
+
 .header {
   display: flex;
 }
