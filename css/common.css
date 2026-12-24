@@ -7,10 +7,10 @@ ol {
   list-style: none;
 }
 
-.header {
+header {
   display: flex;
 }
 
-.gnav__list {
+gnav ol {
   display: flex;
 }
