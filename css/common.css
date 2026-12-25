@@ -1,7 +1,6 @@
 body {
   background-color: #000000; /* 背景色（黒） */
   color: #ffffff;            /* 文字色（白） */
-  justify-content: space-between;
 }
 
 ol {
@@ -10,6 +9,7 @@ ol {
 
 header {
   display: flex;
+  justify-content: space-between;
 }
 
 .gnav ol {
