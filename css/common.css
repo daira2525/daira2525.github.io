@@ -11,6 +11,7 @@ header {
   position: sticky;
   display: flex;
   justify-content: space-between;
+  align-items: flex-end;
 }
 
 .gnav ol {
