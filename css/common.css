@@ -17,3 +17,8 @@ header {
 .gnav ol {
   display: flex;
 }
+
+
+footer {
+  text-align: center;
+}
